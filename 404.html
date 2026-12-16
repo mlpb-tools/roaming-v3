@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>ROAMING V3 · Accompagner la mobilité internationale des jeunes</title>
+
+    <base href="/roaming-v3/" />
+
+    <meta name="theme-color" content="#FEF8F0" />
+    <meta name="description" content="Un parcours de la Mission Locale Pays Basque pour repérer, préparer, suivre et valoriser les projets de mobilité internationale des jeunes." />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="shortcut icon" type="image/png" href="./assets/img/favicon.png" />
+
+    <!-- add to homescreen for ios -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="ROAMING" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <script>
+  const entry = new URL(window.location.href);
+  if (!entry.searchParams.get('epocId')) {
+    entry.searchParams.set('epocId', 'ROAMING-2026-V3');
+    window.history.replaceState(window.history.state, '', entry.href);
+  }
+</script>
+    <script type="module" crossorigin src="./assets/index-D-N9-ZBS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CjwTpkqn.css">
+    <link rel="stylesheet" href="./assets/roaming-lecture.css" />
+    <script defer src="./assets/roaming-recherche.js"></script>
+  </head>
+
+  <body>
+    <div id="app"></div>
+  </body>
+
+</html>
+
