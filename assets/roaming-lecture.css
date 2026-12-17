@@ -531,7 +531,7 @@
 
 #app :is(.rm-etape[data-station=reperer],.toc-chapter:has(a[href*="/reperer-v60-ch"]),.reader:has(.rv-m-reperer),.rv-m-reperer) {
  --signal:url(./demo/epocs/ROAMING-2026-V3/assets/rv65_picto_reperer.svg);
- --etiquette:"MODULE 1 · REPÉRER";--index:"01";--objectif:" — Identifier quand la mobilité peut être une opportunité dans le parcours du jeune.";--ton:#2897D5;
+ --etiquette:"MODULE 1 · PARCOURS ROAMING";--index:"01";--ton:#2897D5;
  --anneaux:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTQ0IDIwMDAiPjxkZWZzPjxtYXNrIGlkPSJubSI+PHJlY3QgeD0iLTIwMDAiIHk9Ii0yMDAwIiB3aWR0aD0iNjAwMCIgaGVpZ2h0PSI2MDAwIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTA4NSIgY3k9IjEwNDAiIHI9IjE2MCIgZmlsbD0iIzAwMCIvPjwvbWFzaz48L2RlZnM+PGcgbWFzaz0idXJsKCNubSkiPjxwYXRoIGQ9Ik0xMDYwIDUzNkwxMDg1IDEwNDAiIHN0cm9rZT0iIzI4OTdENSIgc3Ryb2tlLXdpZHRoPSI0NiIvPjxwYXRoIGQ9Ik03MzEgNjg2TDEwODUgMTA0MCIgc3Ryb2tlPSIjQkZFMEY0IiBzdHJva2Utd2lkdGg9IjQ2Ii8+PHBhdGggZD0iTTU4NiAxMDQ1TDEwODUgMTA0MCIgc3Ryb2tlPSIjQkZFMEY0IiBzdHJva2Utd2lkdGg9IjQ2Ii8+PC9nPjxjaXJjbGUgY3g9IjEwNDciIGN5PSIyNzIiIHI9IjI0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjg5N0Q1IiBzdHJva2Utd2lkdGg9IjQ2Ii8+PGNpcmNsZSBjeD0iNTgwIiBjeT0iNTM1IiByPSIxOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0JGRTBGNCIgc3Ryb2tlLXdpZHRoPSI0NiIvPjxjaXJjbGUgY3g9IjI5OCIgY3k9IjEwNDgiIHI9IjI3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQkZFMEY0IiBzdHJva2Utd2lkdGg9IjQ2Ii8+PC9zdmc+");
  --frise:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDggMjQiPjxwYXRoIGQ9Ik0yIDEyaDM0IiBzdHJva2U9IiMxNzE3MTgiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDYiIGN5PSIxMiIgcj0iNCIgZmlsbD0iIzI4OTdENSIgc3Ryb2tlPSIjMTcxNzE4IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTggMTZsNS04IDUgOCA1LTggNSA4IDUtOCA1IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTAyIDEyYzQtNSA4IDUgMTIgMHM4IDUgMTIgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjg5N0Q1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjEzNCIgeT0iNyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMTcxNzE4Ii8+PC9zdmc+");
  --pastille:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNGRkZGRkYiLz48cGF0aCBkPSJNMCAwVjYiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9wYXR0ZXJuPjxwYXR0ZXJuIGlkPSJoYSIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKC00NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNFM0YxRkEiLz48cGF0aCBkPSJNMCAwVjYiIHN0cm9rZT0iIzI4OTdENSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48L3BhdHRlcm4+PHBhdHRlcm4gaWQ9ImQiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxyZWN0IHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI0IiBjeT0iNCIgcj0iMS42IiBmaWxsPSIjMTcxNzE4Ii8+PC9wYXR0ZXJuPjwvZGVmcz48cGF0aCBkPSJNMjQgNDVTOSAzMCA5IDE5YTE1IDE1IDAgMCAxIDMwIDBjMCAxMS0xNSAyNi0xNSAyNnoiIGZpbGw9IiMyODk3RDUiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIyNCIgY3k9IjE5IiByPSI2IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMxNzE3MTgiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=");
@@ -539,7 +539,7 @@
 
 #app :is(.rm-etape[data-station=preparer],.toc-chapter:has(a[href*="/preparer-v60-ch"]),.reader:has(.rv-m-preparer),.rv-m-preparer) {
  --signal:url(./demo/epocs/ROAMING-2026-V3/assets/rv65_picto_preparer.svg);
- --etiquette:"MODULE 2 · PRÉPARER";--index:"02";--objectif:" — Transformer une piste en projet réalisable et sécurisé.";--ton:#95C11F;
+ --etiquette:"MODULE 2 · PARCOURS ROAMING";--index:"02";--ton:#95C11F;
  --anneaux:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTQ0IDIwMDAiPjxkZWZzPjxtYXNrIGlkPSJubSI+PHJlY3QgeD0iLTIwMDAiIHk9Ii0yMDAwIiB3aWR0aD0iNjAwMCIgaGVpZ2h0PSI2MDAwIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTA4NSIgY3k9IjEwNDAiIHI9IjE2MCIgZmlsbD0iIzAwMCIvPjwvbWFzaz48L2RlZnM+PGcgbWFzaz0idXJsKCNubSkiPjxwYXRoIGQ9Ik0xMDYwIDUzNkwxMDg1IDEwNDAiIHN0cm9rZT0iIzk1QzExRiIgc3Ryb2tlLXdpZHRoPSI0NiIvPjxwYXRoIGQ9Ik03MzEgNjg2TDEwODUgMTA0MCIgc3Ryb2tlPSIjRDNFOEEyIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PHBhdGggZD0iTTU4NiAxMDQ1TDEwODUgMTA0MCIgc3Ryb2tlPSIjRDNFOEEyIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PC9nPjxjaXJjbGUgY3g9IjEwNDciIGN5PSIyNzIiIHI9IjI0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTVDMTFGIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PGNpcmNsZSBjeD0iNTgwIiBjeT0iNTM1IiByPSIxOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0QzRThBMiIgc3Ryb2tlLXdpZHRoPSI0NiIvPjxjaXJjbGUgY3g9IjI5OCIgY3k9IjEwNDgiIHI9IjI3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDNFOEEyIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PC9zdmc+");
  --frise:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDggMjQiPjxwYXRoIGQ9Ik0yIDEyaDM0IiBzdHJva2U9IiMxNzE3MTgiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDYiIGN5PSIxMiIgcj0iNCIgZmlsbD0iIzk1QzExRiIgc3Ryb2tlPSIjMTcxNzE4IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTggMTZsNS04IDUgOCA1LTggNSA4IDUtOCA1IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTAyIDEyYzQtNSA4IDUgMTIgMHM4IDUgMTIgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTVDMTFGIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjEzNCIgeT0iNyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMTcxNzE4Ii8+PC9zdmc+");
  --pastille:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNGRkZGRkYiLz48cGF0aCBkPSJNMCAwVjYiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9wYXR0ZXJuPjxwYXR0ZXJuIGlkPSJoYSIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKC00NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNFRUY2REQiLz48cGF0aCBkPSJNMCAwVjYiIHN0cm9rZT0iIzk1QzExRiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48L3BhdHRlcm4+PHBhdHRlcm4gaWQ9ImQiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxyZWN0IHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI0IiBjeT0iNCIgcj0iMS42IiBmaWxsPSIjMTcxNzE4Ii8+PC9wYXR0ZXJuPjwvZGVmcz48cGF0aCBkPSJNNCAyNmwxNC0yIDEyLTE2aDVsLTUgMTYgMTItMSAzLTZoM2wtMSA5IDEgOWgtM2wtMy02LTEyLTEgNSAxNmgtNUwxOCAzMCA0IDI4eiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMTcxNzE4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNCAyNmgxMCIgc3Ryb2tlPSIjMTcxNzE4IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+");
@@ -547,7 +547,7 @@
 
 #app :is(.rm-etape[data-station=suivre],.toc-chapter:has(a[href*="/suivre-v60-ch"]),.reader:has(.rv-m-suivre),.rv-m-suivre) {
  --signal:url(./demo/epocs/ROAMING-2026-V3/assets/rv65_picto_suivre.svg);
- --etiquette:"MODULE 3 · SUIVRE";--index:"03";--objectif:" — Maintenir le lien et accompagner le jeune pendant sa mobilité.";--ton:#F39200;
+ --etiquette:"MODULE 3 · PARCOURS ROAMING";--index:"03";--ton:#F39200;
  --anneaux:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTQ0IDIwMDAiPjxkZWZzPjxtYXNrIGlkPSJubSI+PHJlY3QgeD0iLTIwMDAiIHk9Ii0yMDAwIiB3aWR0aD0iNjAwMCIgaGVpZ2h0PSI2MDAwIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTA4NSIgY3k9IjEwNDAiIHI9IjE2MCIgZmlsbD0iIzAwMCIvPjwvbWFzaz48L2RlZnM+PGcgbWFzaz0idXJsKCNubSkiPjxwYXRoIGQ9Ik0xMDYwIDUzNkwxMDg1IDEwNDAiIHN0cm9rZT0iI0YzOTIwMCIgc3Ryb2tlLXdpZHRoPSI0NiIvPjxwYXRoIGQ9Ik03MzEgNjg2TDEwODUgMTA0MCIgc3Ryb2tlPSIjRjlEMjlBIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PHBhdGggZD0iTTU4NiAxMDQ1TDEwODUgMTA0MCIgc3Ryb2tlPSIjRjlEMjlBIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PC9nPjxjaXJjbGUgY3g9IjEwNDciIGN5PSIyNzIiIHI9IjI0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjM5MjAwIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PGNpcmNsZSBjeD0iNTgwIiBjeT0iNTM1IiByPSIxOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y5RDI5QSIgc3Ryb2tlLXdpZHRoPSI0NiIvPjxjaXJjbGUgY3g9IjI5OCIgY3k9IjEwNDgiIHI9IjI3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjlEMjlBIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PC9zdmc+");
  --frise:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDggMjQiPjxwYXRoIGQ9Ik0yIDEyaDM0IiBzdHJva2U9IiMxNzE3MTgiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDYiIGN5PSIxMiIgcj0iNCIgZmlsbD0iI0YzOTIwMCIgc3Ryb2tlPSIjMTcxNzE4IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTggMTZsNS04IDUgOCA1LTggNSA4IDUtOCA1IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTAyIDEyYzQtNSA4IDUgMTIgMHM4IDUgMTIgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjM5MjAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjEzNCIgeT0iNyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMTcxNzE4Ii8+PC9zdmc+");
  --pastille:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNGRkZGRkYiLz48cGF0aCBkPSJNMCAwVjYiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9wYXR0ZXJuPjxwYXR0ZXJuIGlkPSJoYSIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKC00NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNGREVGRDkiLz48cGF0aCBkPSJNMCAwVjYiIHN0cm9rZT0iI0YzOTIwMCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48L3BhdHRlcm4+PHBhdHRlcm4gaWQ9ImQiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxyZWN0IHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI0IiBjeT0iNCIgcj0iMS42IiBmaWxsPSIjMTcxNzE4Ii8+PC9wYXR0ZXJuPjwvZGVmcz48cGF0aCBkPSJNNSA4aDM4djI0SDIybC0xMCA5di05SDV6IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMxNzE3MTgiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTYiIGN5PSIyMCIgcj0iMi40IiBmaWxsPSIjRjM5MjAwIi8+PGNpcmNsZSBjeD0iMjQiIGN5PSIyMCIgcj0iMi40IiBmaWxsPSIjRjM5MjAwIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIyMCIgcj0iMi40IiBmaWxsPSIjRjM5MjAwIi8+PC9zdmc+");
@@ -555,7 +555,7 @@
 
 #app :is(.rm-etape[data-station=valoriser],.toc-chapter:has(a[href*="/valoriser-v60-ch"]),.reader:has(.rv-m-valoriser),.rv-m-valoriser) {
  --signal:url(./demo/epocs/ROAMING-2026-V3/assets/rv65_picto_valoriser.svg);
- --etiquette:"MODULE 4 · VALORISER";--index:"04";--objectif:" — Identifier les acquis de la mobilité et les utiliser pour la suite du parcours.";--ton:#D60B52;
+ --etiquette:"MODULE 4 · PARCOURS ROAMING";--index:"04";--ton:#D60B52;
  --anneaux:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTQ0IDIwMDAiPjxkZWZzPjxtYXNrIGlkPSJubSI+PHJlY3QgeD0iLTIwMDAiIHk9Ii0yMDAwIiB3aWR0aD0iNjAwMCIgaGVpZ2h0PSI2MDAwIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iMTA4NSIgY3k9IjEwNDAiIHI9IjE2MCIgZmlsbD0iIzAwMCIvPjwvbWFzaz48L2RlZnM+PGcgbWFzaz0idXJsKCNubSkiPjxwYXRoIGQ9Ik0xMDYwIDUzNkwxMDg1IDEwNDAiIHN0cm9rZT0iI0Q2MEI1MiIgc3Ryb2tlLXdpZHRoPSI0NiIvPjxwYXRoIGQ9Ik03MzEgNjg2TDEwODUgMTA0MCIgc3Ryb2tlPSIjRjNCNEM5IiBzdHJva2Utd2lkdGg9IjQ2Ii8+PHBhdGggZD0iTTU4NiAxMDQ1TDEwODUgMTA0MCIgc3Ryb2tlPSIjRjNCNEM5IiBzdHJva2Utd2lkdGg9IjQ2Ii8+PC9nPjxjaXJjbGUgY3g9IjEwNDciIGN5PSIyNzIiIHI9IjI0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDYwQjUyIiBzdHJva2Utd2lkdGg9IjQ2Ii8+PGNpcmNsZSBjeD0iNTgwIiBjeT0iNTM1IiByPSIxOTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0YzQjRDOSIgc3Ryb2tlLXdpZHRoPSI0NiIvPjxjaXJjbGUgY3g9IjI5OCIgY3k9IjEwNDgiIHI9IjI3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjNCNEM5IiBzdHJva2Utd2lkdGg9IjQ2Ii8+PC9zdmc+");
  --frise:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDggMjQiPjxwYXRoIGQ9Ik0yIDEyaDM0IiBzdHJva2U9IiMxNzE3MTgiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDYiIGN5PSIxMiIgcj0iNCIgZmlsbD0iI0Q2MEI1MiIgc3Ryb2tlPSIjMTcxNzE4IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNTggMTZsNS04IDUgOCA1LTggNSA4IDUtOCA1IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTAyIDEyYzQtNSA4IDUgMTIgMHM4IDUgMTIgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDYwQjUyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjEzNCIgeT0iNyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMTcxNzE4Ii8+PC9zdmc+");
  --pastille:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGRlZnM+PHBhdHRlcm4gaWQ9ImgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNGRkZGRkYiLz48cGF0aCBkPSJNMCAwVjYiIHN0cm9rZT0iIzE3MTcxOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9wYXR0ZXJuPjxwYXR0ZXJuIGlkPSJoYSIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKC00NSkiPjxyZWN0IHdpZHRoPSI2IiBoZWlnaHQ9IjYiIGZpbGw9IiNGQkU0RUMiLz48cGF0aCBkPSJNMCAwVjYiIHN0cm9rZT0iI0Q2MEI1MiIgc3Ryb2tlLXdpZHRoPSIyLjQiLz48L3BhdHRlcm4+PHBhdHRlcm4gaWQ9ImQiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxyZWN0IHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSI0IiBjeT0iNCIgcj0iMS42IiBmaWxsPSIjMTcxNzE4Ii8+PC9wYXR0ZXJuPjwvZGVmcz48cGF0aCBkPSJNMjQgM2w2IDE0IDE1IDEtMTEgMTAgNCAxNS0xNC04LTE0IDggNC0xNUwzIDE4bDE1LTF6IiBmaWxsPSIjRDYwQjUyIiBzdHJva2U9IiMxNzE3MTgiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+");
@@ -686,14 +686,14 @@
 #app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-container::before{
   content:var(--etiquette);background:#fff var(--signal) no-repeat 4px center/30px 30px;padding:5px 12px 5px 42px;min-height:42px
 }
-#app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .card-content::before{display:none}
+#app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .card-content::before{display:block}
 #app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-container {gap:18px;padding:0;min-height:0;margin:0 0 23px}
 #app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-container .title{
   font-size:clamp(1.65rem,8.48cqi,2.37rem)!important;letter-spacing:-.036em;
   max-width:22ch;line-height:1.105;text-wrap:pretty;order:0;margin:0
 }
 #app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-container .title::after {
-  content:var(--objectif);text-transform:none
+  content:none!important;text-transform:none
 }
 #app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-container::after {
   content:"";display:block;position:static!important;order:1;transform:none;
@@ -705,7 +705,7 @@
   background:var(--scene) center 12%/cover no-repeat!important;border:3px solid var(--encre);border-radius:var(--coins);
   box-shadow:6px 6px 0 var(--accent);align-self:flex-start;flex:none
 }
-#app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-icon::after,#app .rv63[data-rv-page] :is(.rm-vignette,.rv-fig--band):has(img[data-rm-scene])::after {
+#app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-icon::after,#app .rv63[data-rv-page] :is(.rm-vignette,.rv-fig--band,.rv-fig--blob):has(img.hero)::after {
   content:"";display:block!important;position:absolute;z-index:2;inset:-13px -9px auto auto;
   width:clamp(41px,13.8cqi,52px);height:auto;aspect-ratio:1;
   background:white var(--pastille) no-repeat center/66% auto;border:2.5px solid var(--encre);border-radius:50%;
@@ -748,12 +748,12 @@
 #app .rv63[data-rv-page] .rv-head::after{width:142px;height:22px}
 #app .rv63[data-rv-page] .rv-head{padding-bottom:24px;margin-bottom:20px}
 #app .rv63[data-rv-page] :is(.rm-hero,.rm-start,.rv-head) p{color:var(--encre);font-weight:510}
-#app .rv63[data-rv-page] :is(.rm-vignette,.rv-fig--band):has(img[data-rm-scene]) {
+#app .rv63[data-rv-page] :is(.rm-vignette,.rv-fig--band,.rv-fig--blob):has(img.hero) {
   width:fit-content;max-width:calc(100% - 9px);justify-self:center;overflow:visible;
   position:relative;margin:4px auto 26px!important;box-shadow:none;background:none;border:0
 }
 #app .rv63[data-rv-page] .rm-hero .rm-vignette {margin:4px auto 8px!important}
-#app .rv63[data-rv-page] :is(.rm-vignette,.rv-fig--band) img.hero[data-rm-scene]{
+#app .rv63[data-rv-page] :is(.rm-vignette,.rv-fig--band,.rv-fig--blob) img.hero{
   max-height:clamp(214px,40vh,330px)!important;
   border-radius:var(--coins)!important;border:3px solid var(--encre)!important;box-shadow:6px 6px 0 var(--a)!important
 }
@@ -772,7 +772,7 @@
 }
 @media (max-width:620px){
   #app ion-split-pane:not(.split-pane-visible) .reader .rv63[data-rv-page] {padding:24px 5.7vw 70px}
-  #app .rv63[data-rv-page] :is(.rm-vignette,.rv-fig--band) img.hero[data-rm-scene]{max-height:300px!important}
+  #app .rv63[data-rv-page] :is(.rm-vignette,.rv-fig--band,.rv-fig--blob) img.hero{max-height:300px!important}
 }
 #app ion-split-pane:not(.split-pane-visible) .reader-actions .reader-action,
 #app ion-split-pane:not(.split-pane-visible) .reader-actions .reader-action:last-child:not(.disabled) {
@@ -788,7 +788,7 @@
 }
 @container(max-width:619px) {
   #app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-container .title{max-width:min(100%,19ch);text-wrap:balance}
-  #app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-container .title::after {content:var(--objectif)}
+  #app .reader:has(:is(.rv-m-reperer,.rv-m-preparer,.rv-m-suivre,.rv-m-valoriser)) .chapter-info .title-container .title::after {content:none!important}
 }
 @container(max-width:740px) {
   #app .wrapper:has(> .epoc-trailer)::before{width:44px;top:-4px}
@@ -796,3 +796,37 @@
 #app ion-content:has(.reader .rv-m-preparer) .reader-actions{--accent:#95c11f}
 #app ion-content:has(.reader .rv-m-suivre) .reader-actions{--accent:#f39200}
 #app ion-content:has(.reader .rv-m-valoriser) .reader-actions{--accent:#d60b52}
+
+/* Habillage de la structure ePoc d’origine. */
+#app .reader .rv63[data-rv-page] .rv-head{padding-inline-end:clamp(34px,10%,88px)}
+#app .reader .rv63[data-rv-page] .rv-head:has(>.rv-pill:only-child){margin-bottom:6px;padding-bottom:0}
+#app .reader .rv63[data-rv-page] .rv-head:has(>.rv-pill:only-child)::after{display:none}
+#app .reader .rv63[data-rv-page] .rv-head :is(h2,h3.rv-h3title){max-width:31ch;text-wrap:balance}
+#app .reader .rv63[data-rv-page] .rv-fig:has(>img.hero){overflow:visible!important}
+#app .reader .rv63[data-rv-page] .rv-fig:is(.rv-fig--blob,.rv-fig--band) img.hero{box-sizing:border-box;object-fit:contain!important;clip-path:none!important;mask:none!important}
+#app .reader .rv63[data-rv-page] .r4-grid>li:has(>.r4-index){
+ display:flex!important;align-items:flex-start;gap:12px;padding:14px 15px!important;box-shadow:3px 4px 0 var(--a)!important
+}
+#app .reader .rv63[data-rv-page] .r4-grid>li>.r4-index{
+ margin:0!important;min-width:34px;height:34px;font-size:.95rem;font-weight:900;line-height:1;font-variant-numeric:tabular-nums
+}
+#app .reader .rv63[data-rv-page] .r4-grid>li:has(>.r4-index)>p{margin:0!important;font-size:1rem;line-height:1.415}
+#app .reader .rv63[data-rv-page] .r4-grid .r4-title{margin:0 0 3px;letter-spacing:-.02em}
+#app .reader .rv63[data-rv-page="reperer-v60-b07"]>.note{border:2px solid var(--encre);box-shadow:4px 4px var(--a);background:#e5f4fc;line-height:1.52}
+@container lecture (min-width:530px){
+ #app .reader .rv63[data-rv-page] .rv-head{gap:16px}
+ #app .reader .rv63[data-rv-page] .rv-head :is(.rv-pill,.rv-label){margin:0}
+}
+@container lecture (max-width:539px){
+ #app .reader .rv63[data-rv-page] .r4-grid{grid-template-columns:minmax(0,1fr)!important}
+ #app .reader .rv63[data-rv-page] .rv-head>:is(h2,h3,p){margin-inline-end:-9%}
+}
+@media(min-width:960px){
+ #app .reader .rv63[data-rv-page="reperer-v60-b07"]{
+  display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);column-gap:clamp(18px,3vw,34px);align-items:start
+ }
+ #app .reader .rv63[data-rv-page="reperer-v60-b07"]>:is(.rv-head,.tb){grid-column:1/-1}
+ #app .reader .rv63[data-rv-page="reperer-v60-b07"]>.rv-fig{grid-column:1;grid-row:2;align-self:end;margin:10px auto 0!important}
+ #app .reader .rv63[data-rv-page="reperer-v60-b07"]>.r4-grid{grid-column:2;grid-row:2/4;grid-template-columns:minmax(0,1fr)!important;margin:0 4px 20px 0!important;gap:12px!important}
+ #app .reader .rv63[data-rv-page="reperer-v60-b07"]>.note{grid-column:1;grid-row:3;margin:22px 4px 20px 0}
+}

@@ -237,12 +237,7 @@
 (() => {
   const app = document.getElementById('app');
   if (!app) return;
-  const modules = [
-    ['reperer', 'Repérer', 'Explorer une envie'],
-    ['preparer', 'Préparer', 'Organiser le départ'],
-    ['suivre', 'Suivre', 'Ajuster le suivi'],
-    ['valoriser', 'Valoriser', 'Faire valoir ses acquis']
-  ];
+  const modules = [["reperer", "REPÉRER"], ["preparer", "PRÉPARER"], ["suivre", "SUIVRE"], ["valoriser", "VALORISER"]];
   function mount(cover) {
     if (cover.querySelector('.rm-itineraire')) return;
     const image = cover.querySelector('.epoc-trailer img[src*="rv87_accueil"]');
@@ -251,20 +246,18 @@
     const nav = document.createElement('nav');
     nav.className = 'rm-itineraire';
     nav.setAttribute('aria-label','Accès direct aux quatre modules');
-    modules.forEach(([slug,title,purpose],index) => {
+    modules.forEach(([slug,title],index) => {
       const link = document.createElement('a');
       const route = '/epoc/play/' + id + '/' + slug + '-v60-ch';
       link.href = new URL('.'+route,document.baseURI).href;
       link.className = 'rm-etape';
       link.dataset.station = slug;
-      link.setAttribute('aria-label','Module '+(index+1)+' · '+title+' — '+purpose);
+      link.setAttribute('aria-label','Module '+(index+1)+' · '+title);
       const text = document.createElement('span');
       text.className = 'rm-legende';
       const name = document.createElement('strong');
       name.textContent = title;
-      const hint = document.createElement('small');
-      hint.textContent = purpose;
-      text.append(name,hint);
+      text.append(name);
       link.append(text);
       link.addEventListener('click', event => {
         if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.defaultPrevented) return;
@@ -291,32 +284,5 @@
   find(app);
   new MutationObserver(changes => {
     for (const change of changes) change.addedNodes.forEach(find);
-  }).observe(app,{subtree:true,childList:true});
-})();
-
-/* Le dessin reste une image native avec son texte alternatif. */
-(() => {
-  const app = document.getElementById('app');
-  if (!app) return;
-  const selector = '.rm-hero > img.hero[data-rm-scene]';
-  function frame(image) {
-    if (!image.matches(selector)) return;
-    if (image.closest('[data-rv-page="preparer-v60-b01"]') && image.getAttribute('src')?.endsWith('/v60_preparer_01.jpg')) {
-      image.src = image.src.replace('v60_preparer_01.jpg','v60_preparer_09.jpg');
-      image.alt = "Samir prépare sa valise. Ses documents, son argent et une photo de ses proches sont devant lui.";
-    }
-    const figure = document.createElement('div');
-    figure.className = 'rv-fig rv-fig--blob rm-vignette';
-    image.before(figure);
-    figure.append(image);
-  }
-  function decorate(el) {
-    if (el.nodeType !== Node.ELEMENT_NODE) return;
-    if (el.matches(selector)) frame(el);
-    else el.querySelectorAll(selector).forEach(frame);
-  }
-  decorate(app);
-  new MutationObserver(records=>{
-    for (const change of records) change.addedNodes.forEach(decorate);
   }).observe(app,{subtree:true,childList:true});
 })();
