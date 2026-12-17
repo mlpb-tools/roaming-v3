@@ -168,3 +168,155 @@
     }).observe(app,{childList:true,subtree:true});
   }
 })();
+
+/* Présentation du titre. Le lecteur garde ses propres liens, onglets et commandes. */
+(() => {
+  const app = document.getElementById('app');
+  if (!app) return;
+  const heading = '.epoc-title h3, .sidebar-epoc-title, .toc-header-title';
+  function styleTitle(el) {
+    if (el.childNodes.length !== 1 || el.firstChild.nodeType !== Node.TEXT_NODE) return;
+    if (!el.textContent.startsWith('ROAMING ')) return;
+    const mark = document.createElement('span');
+    mark.className = 'rm-wordmark';
+    mark.textContent = 'ROAMING ';
+    el.firstChild.deleteData(0, mark.textContent.length);
+    el.prepend(mark);
+  }
+  function decorate(el) {
+    if (el.nodeType !== Node.ELEMENT_NODE) return;
+    if (el.matches(heading)) styleTitle(el);
+    else el.querySelectorAll(heading).forEach(styleTitle);
+  }
+  decorate(app);
+  new MutationObserver(records => {
+    for (const change of records) {
+      if (change.target.matches(heading)) styleTitle(change.target);
+      change.addedNodes.forEach(decorate);
+    }
+  }).observe(app, {subtree:true, childList:true});
+})();
+
+/* Rendre les commandes d’ouverture ePoc accessibles au clavier, sans recréer la navigation. */
+(() => {
+  const app = document.getElementById('app');
+  if (!app) return;
+  function connect(chapter) {
+    const trigger = chapter.querySelector('.toc-chapter-info-details');
+    if (!trigger) return;
+    if (!trigger.hasAttribute('role')) {
+      trigger.setAttribute('role', 'button');
+      trigger.tabIndex = 0;
+      trigger.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          if (!e.repeat) trigger.click();
+        }
+      });
+    }
+    const label = chapter.querySelector('.toc-chapter-info-label')?.textContent || '';
+    trigger.setAttribute('aria-expanded', String(!!chapter.querySelector('.toc-chapter-details')));
+    trigger.setAttribute('aria-label', trigger.textContent.trim() + ' · ' + label);
+  }
+  const lookup = node => {
+    if (node.nodeType !== Node.ELEMENT_NODE) return;
+    const chapter = node.closest('.toc-chapter');
+    if (chapter) connect(chapter);
+    else node.querySelectorAll('.toc-chapter').forEach(connect);
+  };
+  lookup(app);
+  new MutationObserver(records => {
+    for (const change of records) {
+      if (change.target.closest('.toc-chapter')) lookup(change.target);
+      else change.addedNodes.forEach(lookup);
+    }
+  }).observe(app,{subtree:true, childList:true});
+})();
+
+/* Quatre raccourcis vers les chapitres existants du lecteur. */
+(() => {
+  const app = document.getElementById('app');
+  if (!app) return;
+  const modules = [
+    ['reperer', 'Repérer', 'Explorer une envie'],
+    ['preparer', 'Préparer', 'Organiser le départ'],
+    ['suivre', 'Suivre', 'Ajuster le suivi'],
+    ['valoriser', 'Valoriser', 'Faire valoir ses acquis']
+  ];
+  function mount(cover) {
+    if (cover.querySelector('.rm-itineraire')) return;
+    const image = cover.querySelector('.epoc-trailer img[src*="rv87_accueil"]');
+    const id = image?.getAttribute('src')?.match(/epocs\/([^/]+)/)?.[1];
+    if (!id || !/^ROAMING[-\w]+$/.test(id)) return;
+    const nav = document.createElement('nav');
+    nav.className = 'rm-itineraire';
+    nav.setAttribute('aria-label','Accès direct aux quatre modules');
+    modules.forEach(([slug,title,purpose],index) => {
+      const link = document.createElement('a');
+      const route = '/epoc/play/' + id + '/' + slug + '-v60-ch';
+      link.href = new URL('.'+route,document.baseURI).href;
+      link.className = 'rm-etape';
+      link.dataset.station = slug;
+      link.setAttribute('aria-label','Module '+(index+1)+' · '+title+' — '+purpose);
+      const text = document.createElement('span');
+      text.className = 'rm-legende';
+      const name = document.createElement('strong');
+      name.textContent = title;
+      const hint = document.createElement('small');
+      hint.textContent = purpose;
+      text.append(name,hint);
+      link.append(text);
+      link.addEventListener('click', event => {
+        if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.defaultPrevented) return;
+        // Préférer le routeur déjà monté. Le lien reste utilisable sans celui-ci.
+        const router = app.__vue_app__?.config?.globalProperties?.$router;
+        if (!router?.push || !router.hasRoute?.('Player')) return;
+        event.preventDefault();
+        router.push(route).catch(() => location.assign(link.href));
+      });
+      nav.append(link);
+    });
+    const details = cover.querySelector('.epoc-specs');
+    if (details) {
+      details.after(nav);
+    }
+  }
+  function find(node) {
+    if (node.nodeType !== Node.ELEMENT_NODE) return;
+    const trailer = '.epoc-trailer img[src*="rv87_accueil"]';
+    const img = node.matches(trailer) ? node : node.querySelector(trailer);
+    const cover = img?.closest('.wrapper');
+    if (cover) mount(cover);
+  }
+  find(app);
+  new MutationObserver(changes => {
+    for (const change of changes) change.addedNodes.forEach(find);
+  }).observe(app,{subtree:true,childList:true});
+})();
+
+/* Le dessin reste une image native avec son texte alternatif. */
+(() => {
+  const app = document.getElementById('app');
+  if (!app) return;
+  const selector = '.rm-hero > img.hero[data-rm-scene]';
+  function frame(image) {
+    if (!image.matches(selector)) return;
+    if (image.closest('[data-rv-page="preparer-v60-b01"]') && image.getAttribute('src')?.endsWith('/v60_preparer_01.jpg')) {
+      image.src = image.src.replace('v60_preparer_01.jpg','v60_preparer_09.jpg');
+      image.alt = "Samir prépare sa valise. Ses documents, son argent et une photo de ses proches sont devant lui.";
+    }
+    const figure = document.createElement('div');
+    figure.className = 'rv-fig rv-fig--blob rm-vignette';
+    image.before(figure);
+    figure.append(image);
+  }
+  function decorate(el) {
+    if (el.nodeType !== Node.ELEMENT_NODE) return;
+    if (el.matches(selector)) frame(el);
+    else el.querySelectorAll(selector).forEach(frame);
+  }
+  decorate(app);
+  new MutationObserver(records=>{
+    for (const change of records) change.addedNodes.forEach(decorate);
+  }).observe(app,{subtree:true,childList:true});
+})();
