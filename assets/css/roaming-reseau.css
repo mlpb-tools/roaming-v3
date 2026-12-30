@@ -1,0 +1,215 @@
+/* ==========================================================================
+   ROAMING — couche visuelle « réseau » de la coque ePoc (26/12/2026)
+   Applique la DA ROAMING (palette MLPB, Mulish, filets encre, ombres décalées)
+   à l'interface du lecteur : menu, accueil, sommaire, navigation, évaluations,
+   scores, paramètres. Les pages de contenu gardent leurs propres styles.
+   Polices : Mulish (instances fixes 400 à 800), SIL Open Font License 1.1 (assets/font/mulish/OFL.txt).
+   ========================================================================== */
+
+/* ---------- 1. Polices ---------------------------------------------------- */
+@font-face { font-family: "Mulish ROAMING"; font-style: normal; font-weight: 400; font-display: swap; src: url(../font/mulish/Mulish-400.woff2) format("woff2"); }
+@font-face { font-family: "Mulish ROAMING"; font-style: normal; font-weight: 500; font-display: swap; src: url(../font/mulish/Mulish-500.woff2) format("woff2"); }
+@font-face { font-family: "Mulish ROAMING"; font-style: normal; font-weight: 600; font-display: swap; src: url(../font/mulish/Mulish-600.woff2) format("woff2"); }
+@font-face { font-family: "Mulish ROAMING"; font-style: normal; font-weight: 700; font-display: swap; src: url(../font/mulish/Mulish-700.woff2) format("woff2"); }
+@font-face { font-family: "Mulish ROAMING"; font-style: normal; font-weight: 800; font-display: swap; src: url(../font/mulish/Mulish-800.woff2) format("woff2"); }
+@font-face { font-family: "Mulish ROAMING"; font-style: italic; font-weight: 400; font-display: swap; src: url(../font/mulish/Mulish-400i.woff2) format("woff2"); }
+@font-face { font-family: "Mulish ROAMING"; font-style: italic; font-weight: 800; font-display: swap; src: url(../font/mulish/Mulish-800i.woff2) format("woff2"); }
+
+/* Les composants du lecteur appellent « Inria Sans » et « Inria Serif » :
+   ces familles sont redirigées vers Mulish (mêmes graisses déclarées, définies après). */
+@font-face { font-family: "Inria Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url(../font/mulish/Mulish-400.woff2) format("woff2"); }
+@font-face { font-family: "Inria Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url(../font/mulish/Mulish-500.woff2) format("woff2"); }
+@font-face { font-family: "Inria Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url(../font/mulish/Mulish-800.woff2) format("woff2"); }
+@font-face { font-family: "Inria Sans"; font-weight: 300; font-style: italic; font-display: swap; src: url(../font/mulish/Mulish-400i.woff2) format("woff2"); }
+@font-face { font-family: "Inria Sans"; font-weight: 400; font-style: italic; font-display: swap; src: url(../font/mulish/Mulish-400i.woff2) format("woff2"); }
+@font-face { font-family: "Inria Sans"; font-weight: 700; font-style: italic; font-display: swap; src: url(../font/mulish/Mulish-800i.woff2) format("woff2"); }
+@font-face { font-family: "Inria Serif"; font-weight: 300; font-style: normal; font-display: swap; src: url(../font/mulish/Mulish-600.woff2) format("woff2"); }
+@font-face { font-family: "Inria Serif"; font-weight: 400; font-style: normal; font-display: swap; src: url(../font/mulish/Mulish-700.woff2) format("woff2"); }
+@font-face { font-family: "Inria Serif"; font-weight: 700; font-style: normal; font-display: swap; src: url(../font/mulish/Mulish-800.woff2) format("woff2"); }
+@font-face { font-family: "Inria Serif"; font-weight: 300; font-style: italic; font-display: swap; src: url(../font/mulish/Mulish-400i.woff2) format("woff2"); }
+@font-face { font-family: "Inria Serif"; font-weight: 400; font-style: italic; font-display: swap; src: url(../font/mulish/Mulish-400i.woff2) format("woff2"); }
+@font-face { font-family: "Inria Serif"; font-weight: 700; font-style: italic; font-display: swap; src: url(../font/mulish/Mulish-800i.woff2) format("woff2"); }
+
+/* ---------- 2. Couleurs : palette MLPB / DA ROAMING ----------------------- */
+html[color-scheme]:root, html:root {
+  --rr-ink: #171718; --rr-blue: #2897D5; --rr-green: #95C11F; --rr-orange: #F39200;
+  --rr-pink: #D60B52; --rr-violet: #A3195B; --rr-brick: #9F3D3F; --rr-cream: #FEF8F0;
+  --rr-blue-tint: #E3F1FA; --rr-green-tint: #EEF6DD; --rr-orange-tint: #FDEFD9; --rr-pink-tint: #FBE4EC;
+  --rr-font: "Mulish ROAMING", "Mulish", "Muli", Arial, sans-serif;
+  --ion-font-family: var(--rr-font);
+  --ion-default-font: var(--rr-font);
+  /* accent du lecteur (rouge Inria) → encre ROAMING */
+  --ion-color-inria: #171718; --ion-color-inria-rgb: 23, 23, 24;
+  --ion-color-inria-contrast: #ffffff; --ion-color-inria-contrast-rgb: 255, 255, 255;
+  --ion-color-inria-shade: #171718; --ion-color-inria-tint: #171718;
+  /* sélection (cyan Inria) → bleu ROAMING */
+  --ion-color-inria-spe: #2897D5; --ion-color-inria-spe-rgb: 40, 151, 213;
+  --ion-color-inria-spe-contrast: #171718; --ion-color-inria-spe-shade: #2897D5; --ion-color-inria-spe-tint: #2897D5;
+  /* bonne / mauvaise réponse, attestation → vert, rose vif, orange de la palette */
+  --ion-color-inria-correct: #95C11F; --ion-color-inria-correct-rgb: 149, 193, 31;
+  --ion-color-inria-correct-contrast: #171718; --ion-color-inria-correct-shade: #95C11F; --ion-color-inria-correct-tint: #EEF6DD;
+  --ion-color-correct-background: #EEF6DD;
+  --ion-color-inria-incorrect: #D60B52; --ion-color-inria-incorrect-rgb: 214, 11, 82;
+  --ion-color-inria-incorrect-contrast: #ffffff; --ion-color-inria-incorrect-shade: #D60B52; --ion-color-inria-incorrect-tint: #FBE4EC;
+  --ion-color-inria-certificate: #F39200; --ion-color-inria-certificate-rgb: 243, 146, 0;
+  --ion-color-inria-certificate-contrast: #171718; --ion-color-inria-certificate-shade: #F39200; --ion-color-inria-certificate-tint: #FDEFD9;
+}
+html[color-scheme="dark"]:root {
+  --ion-color-inria: #ffffff; --ion-color-inria-rgb: 255, 255, 255;
+  --ion-color-inria-contrast: #171718; --ion-color-inria-contrast-rgb: 23, 23, 24;
+  --ion-color-inria-shade: #ffffff; --ion-color-inria-tint: #ffffff;
+}
+
+/* ---------- 3. Menu latéral : marque ROAMING ------------------------------ */
+.sidebar-logo .epoc-logo {
+  width: 172px !important; height: 69px !important; margin: 2px 0 0 !important;
+  background: url(../img/roaming-wordmark-ink.png) left center / contain no-repeat !important;
+}
+.sidebar-logo .by-inria { display: none !important; }
+html[color-scheme="dark"] .sidebar-logo .epoc-logo { background-image: url(../img/roaming-wordmark-white.png) !important; }
+.sidebar-nav-item.active { font-weight: 800; }
+.sidebar-nav-item.active ion-icon { color: var(--rr-blue) !important; }
+.sidebar-epoc-title { font-weight: 800; }
+
+/* ---------- 4. Boutons ------------------------------------------------------ */
+/* Action principale (C'est parti, Valider, Continuer) : bleu ROAMING, texte et filet encre, ombre décalée */
+ion-button.button-solid.ion-color-inria {
+  --ion-color-base: #2897D5 !important; --ion-color-base-rgb: 40, 151, 213 !important;
+  --ion-color-contrast: #171718 !important; --ion-color-contrast-rgb: 23, 23, 24 !important;
+  --ion-color-shade: #2897D5 !important; --ion-color-tint: #2897D5 !important;
+  --border-width: 2px; --border-style: solid; --border-color: #171718;
+  --border-radius: 12px; --box-shadow: 4px 4px 0 #171718;
+  font-weight: 800; letter-spacing: .05em; margin-right: 6px; margin-bottom: 8px;
+}
+/* Progression (Suivant) : encre, ombre bleue */
+ion-button.button-solid.ion-color-inria-grey {
+  --ion-color-base: #171718 !important; --ion-color-base-rgb: 23, 23, 24 !important;
+  --ion-color-contrast: #ffffff !important; --ion-color-contrast-rgb: 255, 255, 255 !important;
+  --ion-color-shade: #171718 !important; --ion-color-tint: #171718 !important;
+  --border-radius: 12px; --box-shadow: 4px 4px 0 #2897D5;
+  font-weight: 800; letter-spacing: .05em; margin-right: 6px; margin-bottom: 8px;
+}
+ion-button.button-outline { --border-width: 2px; --border-radius: 12px; font-weight: 800; letter-spacing: .04em; }
+html[color-scheme="dark"] ion-button.button-solid.ion-color-inria { --border-color: #ffffff; --box-shadow: 4px 4px 0 #ffffff; }
+html[color-scheme="dark"] ion-button.button-solid.ion-color-inria-grey {
+  --ion-color-base: #ffffff !important; --ion-color-base-rgb: 255, 255, 255 !important;
+  --ion-color-contrast: #171718 !important; --ion-color-contrast-rgb: 23, 23, 24 !important;
+}
+
+/* ---------- 5. Sommaire : couleur et pictogramme de chaque module --------- */
+.toc-chapter { --rr-tone: #171718; }
+.toc-chapter:has(a[href*="/reperer-v60-ch"])   { --rr-tone: #2897D5; }
+.toc-chapter:has(a[href*="/preparer-v60-ch"])  { --rr-tone: #95C11F; }
+.toc-chapter:has(a[href*="/suivre-v60-ch"])    { --rr-tone: #F39200; }
+.toc-chapter:has(a[href*="/valoriser-v60-ch"]) { --rr-tone: #D60B52; }
+.toc-chapter .toc-chapter-summary {
+  border: 2px solid #171718 !important; border-left: 10px solid var(--rr-tone) !important;
+  border-radius: 14px !important; box-shadow: 4px 4px 0 var(--rr-tone) !important;
+}
+.toc-chapter-info-label { font-weight: 800; color: #171718; }
+.toc-chapter-info-details { color: #171718 !important; text-decoration: underline; text-underline-offset: 3px; }
+.toc-chapter-open ion-icon { color: #171718 !important; }
+.toc-chapter:has(a[href*="/reperer-v60-ch"]) .toc-chapter-info-label::before,
+.toc-chapter:has(a[href*="/preparer-v60-ch"]) .toc-chapter-info-label::before,
+.toc-chapter:has(a[href*="/suivre-v60-ch"]) .toc-chapter-info-label::before,
+.toc-chapter:has(a[href*="/valoriser-v60-ch"]) .toc-chapter-info-label::before {
+  content: ""; display: inline-block; width: 26px; height: 26px; margin: -3px 9px 0 0; vertical-align: middle;
+  background: center / contain no-repeat;
+}
+.toc-chapter:has(a[href*="/reperer-v60-ch"]) .toc-chapter-info-label::before { background-image: url(../demo/epocs/ROAMING-2026-REFONTE/assets/rv65_picto_reperer.svg); }
+.toc-chapter:has(a[href*="/preparer-v60-ch"]) .toc-chapter-info-label::before { background-image: url(../demo/epocs/ROAMING-2026-REFONTE/assets/rv65_picto_preparer.svg); }
+.toc-chapter:has(a[href*="/suivre-v60-ch"]) .toc-chapter-info-label::before { background-image: url(../demo/epocs/ROAMING-2026-REFONTE/assets/rv65_picto_suivre.svg); }
+.toc-chapter:has(a[href*="/valoriser-v60-ch"]) .toc-chapter-info-label::before { background-image: url(../demo/epocs/ROAMING-2026-REFONTE/assets/rv65_picto_valoriser.svg); }
+html[color-scheme="dark"] .toc-chapter .toc-chapter-summary { border-color: #ffffff !important; border-left-color: var(--rr-tone) !important; }
+html[color-scheme="dark"] .toc-chapter-info-label, html[color-scheme="dark"] .toc-chapter-info-details,
+html[color-scheme="dark"] .toc-chapter-open ion-icon { color: #ffffff !important; }
+
+/* ---------- 6. Navigation de lecture -------------------------------------- */
+.reader-action { border: 2px solid #171718 !important; box-shadow: 3px 3px 0 #2897D5 !important; color: #171718 !important; }
+html[color-scheme="dark"] .reader-action { border-color: #ffffff !important; color: #ffffff !important; }
+
+/* ---------- 7. Questions et corrections ----------------------------------- */
+.question ion-item.ion-color-inria-contrast-button {
+  --ion-color-base: #ffffff !important; --ion-color-contrast: #171718 !important;
+  --border-width: 2px; --border-style: solid; --border-color: #171718; --border-radius: 12px;
+  margin-bottom: 10px; font-weight: 600;
+}
+.question ion-item.ion-color-inria-contrast-button:has(ion-radio.radio-checked),
+.question ion-item.ion-color-inria-contrast-button:has(ion-checkbox.checkbox-checked) {
+  --ion-color-base: #E3F1FA !important; box-shadow: 4px 4px 0 #2897D5; border-radius: 12px;
+}
+html[color-scheme="dark"] .question ion-item.ion-color-inria-contrast-button { --ion-color-base: #23232C !important; --ion-color-contrast: #ffffff !important; --border-color: #ffffff; }
+html[color-scheme="dark"] .question ion-item.ion-color-inria-contrast-button:has(ion-radio.radio-checked),
+html[color-scheme="dark"] .question ion-item.ion-color-inria-contrast-button:has(ion-checkbox.checkbox-checked) { --ion-color-base: #384257 !important; }
+.correction-right { color: #171718 !important; font-weight: 800; }
+html[color-scheme="dark"] .correction-right { color: #ffffff !important; }
+.correction-icon.correct { background: #95C11F !important; color: #171718 !important; }
+.correction-icon.incorrect, .correction-icon.wrong { background: #D60B52 !important; color: #ffffff !important; }
+
+/* ---------- 8. Boutons à contour (Recommencer, Table des matières) -------- */
+html[color-scheme]:root, html:root {
+  --ion-color-outline-button: #171718; --ion-color-outline-button-rgb: 23, 23, 24;
+  --ion-color-outline-button-contrast: #ffffff; --ion-color-outline-button-contrast-rgb: 255, 255, 255;
+  --ion-color-outline-button-shade: #171718; --ion-color-outline-button-tint: #171718;
+}
+html[color-scheme="dark"]:root {
+  --ion-color-outline-button: #ffffff; --ion-color-outline-button-rgb: 255, 255, 255;
+  --ion-color-outline-button-contrast: #171718; --ion-color-outline-button-contrast-rgb: 23, 23, 24;
+  --ion-color-outline-button-shade: #ffffff; --ion-color-outline-button-tint: #ffffff;
+}
+
+/* ---------- 9. Badges : hexagone aux couleurs du module, sans marque ePoc -- */
+/* (navigateurs qui remplacent l'image par « content » ; sinon hexagone encre ROAMING) */
+.badge-image:has(img[src*="rv72_badge_reperer"]) img.image-shape:not([src*="grey"])   { content: url(../img/badges/hexa-reperer.svg); }
+.badge-image:has(img[src*="rv72_badge_preparer"]) img.image-shape:not([src*="grey"])  { content: url(../img/badges/hexa-preparer.svg); }
+.badge-image:has(img[src*="rv72_badge_suivre"]) img.image-shape:not([src*="grey"])    { content: url(../img/badges/hexa-suivre.svg); }
+.badge-image:has(img[src*="rv72_badge_valoriser"]) img.image-shape:not([src*="grey"]) { content: url(../img/badges/hexa-valoriser.svg); }
+.badge-image:has(img[src*="rv72_badge_parcours"]) img.image-shape:not([src*="grey"])  { content: url(../img/badges/hexa-parcours.svg); }
+
+/* ---------- 10. Mode sombre : états actifs lisibles ----------------------- */
+html[color-scheme="dark"] .sidebar-nav-item.active { background: rgba(255, 255, 255, .12) !important; color: #ffffff !important; }
+html[color-scheme="dark"] .tabs-header.selected { background: #ffffff !important; color: #171718 !important; }
+
+/* ---------- 11. Finitions ---------------------------------------------------- */
+.toc-chapter { background: transparent !important; box-shadow: none !important; }
+ion-button.button-outline { letter-spacing: .01em; white-space: normal; }
+ion-button.button-outline::part(native) { line-height: 1.2; padding-top: 8px; padding-bottom: 8px; }
+@media (max-width: 480px) {
+  ion-button.button-solid.ion-color-inria, ion-button.button-solid.ion-color-inria-grey { letter-spacing: .02em; }
+}
+
+/* ---------- 12. Contrastes (27/12) : attestation et fenêtres de dialogue ----- */
+/* Bandeau « Félicitations » de la page Score : texte encre sur orange (7,6:1 ; 2,4:1 en blanc avant) */
+.certificate.success, .certificate.success h5, .certificate.success h6, .certificate.success p { color: #171718 !important; }
+/* Bouton « Obtenir l'attestation » : texte, filet et ombre encre sur fond blanc (17,9:1 ; texte orange à 2,4:1 avant) */
+.certificate.success ion-button { --border-color: #171718; --border-width: 2px; --border-style: solid; --box-shadow: 3px 3px 0 #171718; }
+.certificate.success ion-button span, .certificate.success ion-button ion-icon { color: #171718 !important; }
+/* Fenêtres de dialogue du lecteur (« Renseigner vos informations », etc.) : encre et bleu ROAMING au lieu du bleu Ionic */
+ion-alert {
+  --ion-color-primary: #171718; --ion-color-primary-rgb: 23, 23, 24;
+  --ion-color-primary-contrast: #ffffff; --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #171718; --ion-color-primary-tint: #2e2e30;
+}
+ion-alert .alert-wrapper { border: 2px solid #171718; border-radius: 16px !important; box-shadow: 6px 6px 0 #2897D5 !important; }
+ion-alert .alert-title { color: #171718 !important; font-weight: 800 !important; }
+ion-alert .alert-message { color: #4A4A4D !important; }                        /* 8,8:1 */
+ion-alert .alert-input { border-bottom: 2px solid #6B6B6F !important; }        /* limite du champ 5,3:1 */
+ion-alert .alert-input:focus { border-bottom-color: #171718 !important; }
+ion-alert .alert-input::placeholder { color: #6B6B6F !important; opacity: 1 !important; }   /* 5,3:1 */
+ion-alert .alert-button { color: #171718 !important; font-weight: 800 !important; border-radius: 10px !important; padding: 8px 16px !important; }
+ion-alert .alert-button:not(.secondary):not(.alert-button-role-cancel) {
+  background: #2897D5 !important; border: 2px solid #171718 !important; box-shadow: 3px 3px 0 #171718 !important;   /* encre sur bleu 5,5:1 */
+}
+ion-alert .alert-button:focus-visible { outline: 3px solid #2897D5 !important; outline-offset: 2px; }
+html[color-scheme="dark"] ion-alert {
+  --ion-color-primary: #ffffff; --ion-color-primary-rgb: 255, 255, 255;
+  --ion-color-primary-contrast: #171718; --ion-color-primary-contrast-rgb: 23, 23, 24;
+  --ion-color-primary-shade: #ffffff; --ion-color-primary-tint: #ffffff;
+}
+html[color-scheme="dark"] ion-alert .alert-wrapper { border-color: #ffffff; }
+html[color-scheme="dark"] ion-alert .alert-title, html[color-scheme="dark"] ion-alert .alert-button.secondary,
+html[color-scheme="dark"] ion-alert .alert-button.alert-button-role-cancel { color: #ffffff !important; }
+html[color-scheme="dark"] ion-alert .alert-message { color: #D4D4D8 !important; }
+html[color-scheme="dark"] ion-alert .alert-input { border-bottom-color: #A1A1A6 !important; }
+html[color-scheme="dark"] ion-alert .alert-input:focus { border-bottom-color: #ffffff !important; }
+html[color-scheme="dark"] ion-alert .alert-input::placeholder { color: #A1A1A6 !important; }
