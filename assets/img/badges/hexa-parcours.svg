@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="90px" height="99.999651px" viewBox="0 0 90 99.999651" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>606F6D8E-F33D-45FA-8676-D8E33A5E5250</title>
+    <defs>
+        <path d="M49.5855121,1.21141679 L85.3887979,21.6464204 C88.237961,23.2744697 90,26.2916416 90,29.5634892 L90,70.4371349 C89.9973567,73.708715 88.2343196,76.7245405 85.3846636,78.3508979 L49.5809371,98.7854457 C49.2079924,98.9981761 48.8203119,99.1842165 48.438925,99.3349741 C45.8221997,100.385439 42.8639163,100.182478 40.4195379,98.7850102 L4.61537912,78.3509223 C1.76568038,76.7245405 0.00264331179,73.708715 0,70.4341064 L0,29.5613233 C0.00189067038,26.2889964 1.76503059,23.2722027 4.6153849,21.645446 L40.4258823,1.20774879 C43.2613492,-0.403193742 46.7436038,-0.403193742 49.5855121,1.21141679 Z" id="path-1"></path>
+        <filter x="-31.7%" y="-25.5%" width="163.3%" height="157.0%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="3" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="9" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.665704257   0 0 0 0 0.665704257   0 0 0 0 0.665704257  0 0 0 0.146279502 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="TROPHEE-APP" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="9-ECRAN-INFO" transform="translate(-142, -109.0005)" fill-rule="nonzero">
+            <g id="POPIN" transform="translate(15, 63)">
+                <g id="Group-2" transform="translate(97, 29)">
+                    <g id="BADGE" transform="translate(30, 17)">
+                        <g id="forme" transform="translate(0, 0.0005)">
+                            <g id="Path">
+                                <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                                <use fill="#A3195B" xlink:href="#path-1"></use>
+                            </g>
+                            
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
