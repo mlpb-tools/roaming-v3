@@ -43,13 +43,11 @@
       "purpose": "any maskable"
     }
   ],
-  "name": "ROAMING V3 · Mobilité internationale des jeunes",
-  "short_name": "ROAMING V3",
+  "name": "ROAMING · Accompagner la mobilité internationale des jeunes",
+  "short_name": "ROAMING",
   "lang": "fr",
   "id": "./",
   "scope": "./",
   "start_url": "./",
-  "display": "standalone",
-  "theme_color": "#FEF8F0",
-  "background_color": "#FEF8F0"
+  "display": "standalone"
 }
