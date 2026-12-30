@@ -2,12 +2,11 @@
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <title>ROAMING V3 · Accompagner la mobilité internationale des jeunes</title>
+    <title>ROAMING · Mission Locale Pays Basque</title>
+    <meta name="claude:search" content="Aperçu navigable du module de formation ROAMING sur la mobilité internationale des jeunes, avec ses quatre étapes Repérer, Préparer, Suivre et Valoriser. On parcourt le sommaire et les pages du module comme dans l’application mobile.">
 
-    <base href="/roaming-v3/" />
+    <base href="./" />
 
-    <meta name="theme-color" content="#FEF8F0" />
-    <meta name="description" content="Un parcours de la Mission Locale Pays Basque pour repérer, préparer, suivre et valoriser les projets de mobilité internationale des jeunes." />
     <meta name="color-scheme" content="light dark" />
     <meta
       name="viewport"
@@ -23,17 +22,29 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="ROAMING" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-    <script>
-  const entry = new URL(window.location.href);
-  if (!entry.searchParams.get('epocId')) {
-    entry.searchParams.set('epocId', 'ROAMING-2026-V3');
-    window.history.replaceState(window.history.state, '', entry.href);
-  }
-</script>
+    <script>if(!location.hash||location.hash==='#'){history.replaceState(null,'',location.pathname+location.search+'#/epoc/toc/ROAMING-2026-REFONTE')}</script>
     <script type="module" crossorigin src="./assets/index-D-N9-ZBS.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CjwTpkqn.css">
-    <link rel="stylesheet" href="./assets/roaming-lecture.css" />
-    <script defer src="./assets/roaming-recherche.js"></script>
+    <link rel="stylesheet" href="./assets/css/roaming-reseau.css">
+    <style id="roaming-ajustements">
+/* ROAMING – ajustement d'affichage sur ordinateur (n'affecte pas le mobile) */
+@media (min-width: 768px) {
+  /* En-tête de page plus compact : pastille module + étiquette sur une même ligne */
+  .rv63 { padding-top: 20px; }
+  .rv63 .rv-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: 18px; }
+  .rv63 .rv-head .rv-pill { margin: 0; }
+  .rv63 .rv-head .rv-label { height: 46px; width: auto; margin: 0; }
+  .rv63 .rv-head > h1, .rv63 .rv-head > h2 { flex-basis: 100%; margin: 6px 0 0; }
+
+  /* Illustrations proportionnées à la hauteur de l'écran */
+  .rv63 .rv-fig--band img   { height: clamp(160px, 30vh, 290px); }
+  .rv63 .rv-fig--blob       { max-width: clamp(340px, calc(50vh * 4 / 3), 100%); margin-left: auto !important; margin-right: auto !important; }
+  .rv63 .rv-fig--window     { max-width: clamp(300px, 50vh, 100%); margin-left: auto !important; margin-right: auto !important; }
+  .rv63 .ro-v55-detailbody img.hero { max-height: 60vh; width: auto; max-width: 100%; display: block; margin-left: auto !important; margin-right: auto !important; }
+}
+    </style>
+    <link rel="stylesheet" href="./assets/css/roaming-contenu.css">
+  <link rel="stylesheet" href="./assets/css/roaming-decisions.css">
   </head>
 
   <body>
@@ -41,4 +52,3 @@
   </body>
 
 </html>
-
